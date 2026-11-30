@@ -580,3 +580,14 @@ p .text-link, li .text-link, dd .text-link{
 }
 .row-link{ color: inherit; text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 3px; }
 .row-link:hover{ color: var(--accent); }
+
+/* Service-page FAQ (details/summary, no JS) */
+.faq{ display: grid; gap: .5rem; margin-bottom: .5rem; }
+.faq-item{ border: 1.5px solid var(--line); border-radius: var(--radius-lg); padding: 0 1rem; }
+.faq-item summary{ cursor: pointer; list-style: none; padding: .95rem 1.5rem .95rem 0; font-weight: 700; position: relative; }
+.faq-item summary::-webkit-details-marker{ display: none; }
+.faq-item summary::after{ content: "+"; position: absolute; right: 0; top: .8rem; color: var(--accent); font-size: 1.3rem; font-weight: 700; }
+.faq-item[open] summary::after{ content: "–"; }
+.faq-item p{ margin: 0 0 1rem; color: var(--muted); line-height: 1.6; }
+.faq-item p .text-link{ display: inline; min-height: 0; font-size: inherit; line-height: inherit; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.plain-list{ margin: 0; padding-left: 1.2rem; display: grid; gap: .35rem; }

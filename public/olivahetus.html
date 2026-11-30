@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Õlivahetus Tallinnas 85 € koos õli ja filtriga | Misfire Customs</title>
-<meta name="description" content="Õlivahetus Tallinnas Kadaka piirkonnas, Iva 12. 85 € koos õli (kuni 5 l) ja õlifiltriga. Eelneval kokkuleppel ka õhtuti ja nädalavahetustel.">
+<title>Õlivahetus Tallinnas 85 € koos õliga | Misfire, Kadaka</title>
+<meta name="description" content="Õlivahetus Tallinnas Kadakal, Iva 12: 85 € koos õli (kuni 5 l) ja õlifiltriga, umbes 1 tund. Eelneval kokkuleppel ka õhtuti ja nädalavahetustel.">
 <link rel="alternate" hreflang="et" href="https://www.misfire.ee/olivahetus">
 <link rel="alternate" hreflang="en" href="https://www.misfire.ee/en/oil-change">
 <link rel="alternate" hreflang="x-default" href="https://www.misfire.ee/olivahetus">
@@ -13,8 +13,8 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="et_EE">
 <meta property="og:site_name" content="Misfire Customs">
-<meta property="og:title" content="Õlivahetus Tallinnas 85 € koos õli ja filtriga | Misfire Customs">
-<meta property="og:description" content="Õlivahetus Tallinnas Kadaka piirkonnas, Iva 12. 85 € koos õli (kuni 5 l) ja õlifiltriga. Eelneval kokkuleppel ka õhtuti ja nädalavahetustel.">
+<meta property="og:title" content="Õlivahetus Tallinnas 85 € koos õliga | Misfire, Kadaka">
+<meta property="og:description" content="Õlivahetus Tallinnas Kadakal, Iva 12: 85 € koos õli (kuni 5 l) ja õlifiltriga, umbes 1 tund. Eelneval kokkuleppel ka õhtuti ja nädalavahetustel.">
 <meta property="og:url" content="https://www.misfire.ee/olivahetus">
 <meta property="og:image" content="https://www.misfire.ee/assets/og-image.jpg">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -24,22 +24,154 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;0,600;0,700;0,800;1,900&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/styles.css?v=18">
+<link rel="stylesheet" href="/css/styles.css?v=19">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "Õlivahetus",
-  "serviceType": "Mootoriõli ja õlifiltri vahetus",
-  "areaServed": "Tallinn",
-  "provider": {
-    "@type": "AutoRepair",
-    "name": "Misfire Customs",
-    "url": "https://www.misfire.ee/",
-    "telephone": "+37256984655",
-    "address": {"@type": "PostalAddress", "streetAddress": "Iva 12", "addressLocality": "Tallinn", "addressCountry": "EE"}
-  },
-  "offers": {"@type": "Offer", "price": 85, "priceCurrency": "EUR", "description": "Õlivahetus koos õli (kuni 5 l) ja õlifiltriga"}
+  "@graph": [
+    {
+      "@type": "AutoRepair",
+      "@id": "https://www.misfire.ee/#business",
+      "name": "Misfire Customs",
+      "legalName": "Misfire Customs OÜ",
+      "url": "https://www.misfire.ee/",
+      "telephone": "+37256984655",
+      "email": "misfire@misfire.ee",
+      "image": "https://www.misfire.ee/assets/og-image.jpg",
+      "logo": "https://www.misfire.ee/assets/logo-240.webp",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Iva tn 12",
+        "postalCode": "12618",
+        "addressLocality": "Tallinn",
+        "addressRegion": "Harju maakond",
+        "addressCountry": "EE"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 59.4033072,
+        "longitude": 24.6483845
+      },
+      "hasMap": "https://maps.app.goo.gl/CkrSw9BeQMksWmGz7",
+      "description": "Autoremont ja hooldus Tallinnas Kadakal, Iva 12: õlivahetus, filtrite vahetus, piduriremont, rehvivahetus, diagnostika, veermik, elektritööd, keretööd, akende toonimine ja tulede poleerimine. Eelneval kokkuleppel ka õhtuti ja nädalavahetustel.",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Tallinn"
+        },
+        {
+          "@type": "Place",
+          "name": "Kadaka, Tallinn"
+        },
+        {
+          "@type": "Place",
+          "name": "Mustamäe, Tallinn"
+        }
+      ],
+      "priceRange": "€€",
+      "currenciesAccepted": "EUR",
+      "knowsLanguage": [
+        "et",
+        "en"
+      ],
+      "sameAs": [
+        "https://www.instagram.com/misfire.studio/",
+        "https://maps.app.goo.gl/CkrSw9BeQMksWmGz7"
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.misfire.ee/olivahetus#service",
+      "name": "Õlivahetus",
+      "serviceType": "Mootoriõli ja õlifiltri vahetus",
+      "url": "https://www.misfire.ee/olivahetus",
+      "areaServed": {
+        "@type": "City",
+        "name": "Tallinn"
+      },
+      "provider": {
+        "@id": "https://www.misfire.ee/#business"
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "price": 85,
+          "priceCurrency": "EUR",
+          "description": "Õlivahetus koos õli (kuni 5 l) ja õlifiltriga"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Kui palju maksab õlivahetus?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Õlivahetus maksab 85 € ja hinnas on mootoriõli (kuni 5 liitrit), uus õlifilter ja töö. Kui mootorisse läheb üle 5 liitri õli, lisandub lisaõli hind."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kui kaua õlivahetus aega võtab?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tavaliselt umbes 1 tund. Ütle kokkuleppimisel, kas soovid autot oodata või jätad selle meile."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kui tihti peaks õli vahetama?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vaata auto hooldusraamatut. Enamikul autodel on vahetusintervall 10 000–15 000 km või kord aastas, sõltuvalt sellest, kumb tuleb enne. Kui sõidad palju linnas või lühikesi otsi, tasub õli vahetada sagedamini."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Millist õli te kasutate?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Valime õli auto tootja nõuete järgi. Selleks kirjuta päringus auto mark, mudel, aasta ja mootor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kas saan tuua oma õli ja filtri?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Jah. Sel juhul maksad ainult töö eest. Kirjuta päringus, et tood osad ise."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kas saab samal ajal vahetada ka teisi filtreid?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Jah. Salongi- või õhufiltri vahetus maksab 20 € + filter. Vaata lähemalt filtrite vahetuse lehelt."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Avaleht",
+          "item": "https://www.misfire.ee/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Õlivahetus",
+          "item": "https://www.misfire.ee/olivahetus"
+        }
+      ]
+    }
+  ]
 }
 </script>
 </head>
@@ -77,7 +209,7 @@
   <div class="wrap price-wrap">
     <header class="page-head">
       <h1>Õlivahetus Tallinnas</h1>
-      <p class="lede">Mootoriõli ja õlifiltrit vahetame töökojas Kadakal, Iva 12. Õlivahetus maksab 85&nbsp;€ ja hinnas on õli (kuni 5&nbsp;l) ning õlifilter. Eelneval kokkuleppel töötame ka õhtuti ja nädalavahetustel.</p>
+      <p class="lede">Mootoriõli ja õlifiltrit vahetame töökojas Kadakal, Iva 12. Õlivahetus maksab 85&nbsp;€ ja hinnas on õli (kuni 5&nbsp;l) ning õlifilter. Töö võtab umbes tunni. Eelneval kokkuleppel töötame ka õhtuti ja nädalavahetustel.</p>
       <div class="btn-row" style="margin-top:1.25rem">
         <a class="btn btn-accent btn-stack" href="sms:+37256984655"><span>Kirjuta</span><span class="nowrap">5698&nbsp;4655</span></a>
         <a class="btn btn-outline" href="/kontakt">Esita päring</a>
@@ -87,19 +219,54 @@
     <table class="price-table">
       <caption class="visually-hidden">Õlivahetuse hinnad</caption>
       <tbody>
-          <tr><th scope="row">Õlivahetus <span class="row-note">õli (kuni 5 l) ja õlifilter hinnas</span></th><td>85 €</td></tr>
+          <tr><th scope="row">Õlivahetus <span class="row-note">õli (kuni 5 l), õlifilter ja töö</span></th><td>85 €</td></tr>
           <tr><th scope="row">Salongi- või õhufiltri vahetus <span class="row-note">töö; filter lisandub</span></th><td>20 €</td></tr>
       </tbody>
     </table>
     <h2 class="price-heading">Mida õlivahetus sisaldab</h2>
     <div class="price-notes">
-      <p class="lede">Laseme vana õli välja, vahetame õlifiltri ja valame mootorisse uue õli. Hinnas on kuni 5 liitrit õli. Kui sinu auto mootorisse läheb rohkem, lisandub lisaõli hind.</p>
-      <p class="lede">Soovi korral vahetame samal ajal ka salongi- või õhufiltri (20&nbsp;€ töö, filter lisandub).</p>
+      <p class="lede">Laseme vana mootoriõli välja, vahetame õlifiltri ja valame mootorisse uue õli, mis vastab auto tootja nõuetele. Hinnas on kuni 5 liitrit õli. Kui sinu auto mootorisse läheb rohkem, lisandub lisaõli hind.</p>
+      <p class="lede">Kui märkame töö käigus midagi, mis vajab tähelepanu, ütleme sulle enne, kui midagi lisaks teeme.</p>
+    </div>
+    <h2 class="price-heading">Kui kaua see aega võtab</h2>
+    <div class="price-notes">
+      <p class="lede">Õlivahetus võtab tavaliselt umbes 1 tund. Kui vahetame samal ajal salongi- või õhufiltri, lisandub umbes pool tundi.</p>
     </div>
     <h2 class="price-heading">Kuidas aega kokku leppida</h2>
     <div class="price-notes">
-      <p class="lede">Kirjuta numbrile <a class="text-link" href="sms:+37256984655">+372&nbsp;5698&nbsp;4655</a> või saada päring <a class="text-link" href="/kontakt">kontaktivormiga</a>. Kirjuta auto mark, mudel, aasta ja mootor (näiteks Volvo V40 1.8 bensiin), siis valime õige õli ja filtri ning ütleme vaba aja.</p>
-      <p class="lede">Teeme ka <a class="text-link" href="/rehvivahetus">rehvivahetust</a> ja muid hooldustöid. Vaata kogu <a class="text-link" href="/hinnakiri">hinnakirja</a>.</p>
+      <p class="lede">Kirjuta numbrile <a class="text-link" href="sms:+37256984655">+372&nbsp;5698&nbsp;4655</a> või saada päring <a class="text-link" href="/kontakt">kontaktivormiga</a>. Lisa auto mark, mudel, aasta ja mootor (näiteks Volvo V40 1.8 bensiin), siis valime õige õli ja filtri ning pakume sobiva aja.</p>
+      <p class="lede">Töökoda asub Tallinnas Kadakal, aadressil <a class="text-link" href="https://maps.app.goo.gl/CkrSw9BeQMksWmGz7" target="_blank" rel="noopener">Iva tn 12</a>, Mustamäe linnaosas. Eelneval kokkuleppel töötame ka õhtuti ja nädalavahetustel, mil enamik töökodasid on kinni.</p>
+    </div>
+    <h2 class="price-heading" id="kkk">Korduma kippuvad küsimused</h2>
+    <div class="faq">
+      <details class="faq-item">
+        <summary>Kui palju maksab õlivahetus?</summary>
+        <p>Õlivahetus maksab 85&nbsp;€ ja hinnas on mootoriõli (kuni 5 liitrit), uus õlifilter ja töö. Kui mootorisse läheb üle 5 liitri õli, lisandub lisaõli hind.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Kui kaua õlivahetus aega võtab?</summary>
+        <p>Tavaliselt umbes 1 tund. Ütle kokkuleppimisel, kas soovid autot oodata või jätad selle meile.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Kui tihti peaks õli vahetama?</summary>
+        <p>Vaata auto hooldusraamatut. Enamikul autodel on vahetusintervall 10&nbsp;000–15&nbsp;000 km või kord aastas, sõltuvalt sellest, kumb tuleb enne. Kui sõidad palju linnas või lühikesi otsi, tasub õli vahetada sagedamini.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Millist õli te kasutate?</summary>
+        <p>Valime õli auto tootja nõuete järgi. Selleks kirjuta päringus auto mark, mudel, aasta ja mootor.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Kas saan tuua oma õli ja filtri?</summary>
+        <p>Jah. Sel juhul maksad ainult töö eest. Kirjuta päringus, et tood osad ise.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Kas saab samal ajal vahetada ka teisi filtreid?</summary>
+        <p>Jah. Salongi- või õhufiltri vahetus maksab 20&nbsp;€ + filter. Vaata lähemalt <a class="text-link" href="/filtrite-vahetus">filtrite vahetuse</a> lehelt.</p>
+      </details>
+    </div>
+    <h2 class="price-heading">Teised teenused</h2>
+    <div class="price-notes">
+      <p class="lede"><a class="text-link" href="/filtrite-vahetus">Filtrite vahetus</a> · <a class="text-link" href="/piduriremont">Piduriremont</a> · <a class="text-link" href="/rehvivahetus">Rehvivahetus</a> · <a class="text-link" href="/hinnakiri">Kogu hinnakiri</a></p>
     </div>
   </div>
   <section class="section" style="padding-top:var(--section)">
@@ -107,7 +274,7 @@
       <div class="cta-band">
         <div class="section-head" style="margin:0">
           <h2>Broneeri õlivahetus</h2>
-          <p class="lede">Iva 12, Tallinn. Eelneval kokkuleppel ka õhtuti ja nädalavahetustel.</p>
+          <p class="lede">Iva tn 12, Tallinn. Eelneval kokkuleppel ka õhtuti ja nädalavahetustel.</p>
         </div>
         <a class="btn btn-accent" href="sms:+37256984655">Kirjuta</a>
       </div>
@@ -123,7 +290,7 @@
       </div>
       <div class="footer-col">
         <h2>Kontakt</h2>
-        <a href="https://maps.app.goo.gl/CkrSw9BeQMksWmGz7" target="_blank" rel="noopener">Iva 12, Tallinn</a>
+        <a href="https://maps.app.goo.gl/CkrSw9BeQMksWmGz7" target="_blank" rel="noopener">Iva tn 12, 12618 Tallinn</a>
         <a href="tel:+37256984655">+372&nbsp;5698&nbsp;4655</a>
         <a href="mailto:misfire@misfire.ee">misfire@misfire.ee</a>
         <a href="https://www.instagram.com/misfire.studio/" target="_blank" rel="noopener">@misfire.studio</a>
@@ -134,6 +301,8 @@
         <h2>Menüü</h2>
         <a href="/rehvivahetus">Rehvivahetus</a>
         <a href="/olivahetus">Õlivahetus</a>
+        <a href="/filtrite-vahetus">Filtrite vahetus</a>
+        <a href="/piduriremont">Piduriremont</a>
         <a href="/hinnakiri">Hinnakiri</a>
         <a class="needs-photos" href="/tehtud-tood">Tehtud tööd</a>
         <a href="/kontakt">Kontakt</a>
