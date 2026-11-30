@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Oil change in Tallinn 85 € with oil and filter | Misfire Customs</title>
-<meta name="description" content="Oil change in Tallinn, Kadaka area, Iva 12. 85 € including oil (up to 5 l) and oil filter. Evenings and weekends by arrangement.">
+<title>Oil change in Tallinn 85 € with oil | Misfire, Kadaka</title>
+<meta name="description" content="Oil change in Tallinn, Kadaka, Iva 12: 85 € including oil (up to 5 l) and oil filter, about 1 hour. Evenings and weekends by arrangement.">
 <link rel="alternate" hreflang="et" href="https://www.misfire.ee/olivahetus">
 <link rel="alternate" hreflang="en" href="https://www.misfire.ee/en/oil-change">
 <link rel="alternate" hreflang="x-default" href="https://www.misfire.ee/olivahetus">
@@ -13,8 +13,8 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_GB">
 <meta property="og:site_name" content="Misfire Customs">
-<meta property="og:title" content="Oil change in Tallinn 85 € with oil and filter | Misfire Customs">
-<meta property="og:description" content="Oil change in Tallinn, Kadaka area, Iva 12. 85 € including oil (up to 5 l) and oil filter. Evenings and weekends by arrangement.">
+<meta property="og:title" content="Oil change in Tallinn 85 € with oil | Misfire, Kadaka">
+<meta property="og:description" content="Oil change in Tallinn, Kadaka, Iva 12: 85 € including oil (up to 5 l) and oil filter, about 1 hour. Evenings and weekends by arrangement.">
 <meta property="og:url" content="https://www.misfire.ee/en/oil-change">
 <meta property="og:image" content="https://www.misfire.ee/assets/og-image.jpg">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -28,18 +28,150 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "Oil change",
-  "serviceType": "Engine oil and oil filter change",
-  "areaServed": "Tallinn",
-  "provider": {
-    "@type": "AutoRepair",
-    "name": "Misfire Customs",
-    "url": "https://www.misfire.ee/en/",
-    "telephone": "+37256984655",
-    "address": {"@type": "PostalAddress", "streetAddress": "Iva tn 12", "postalCode": "12618", "addressLocality": "Tallinn", "addressCountry": "EE"}
-  },
-  "offers": {"@type": "Offer", "price": 85, "priceCurrency": "EUR", "description": "Oil change including oil (up to 5 l) and oil filter"}
+  "@graph": [
+    {
+      "@type": "AutoRepair",
+      "@id": "https://www.misfire.ee/#business",
+      "name": "Misfire Customs",
+      "legalName": "Misfire Customs OÜ",
+      "url": "https://www.misfire.ee/en/",
+      "telephone": "+37256984655",
+      "email": "misfire@misfire.ee",
+      "image": "https://www.misfire.ee/assets/og-image.jpg",
+      "logo": "https://www.misfire.ee/assets/logo-240.webp",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Iva tn 12",
+        "postalCode": "12618",
+        "addressLocality": "Tallinn",
+        "addressRegion": "Harju maakond",
+        "addressCountry": "EE"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 59.4033072,
+        "longitude": 24.6483845
+      },
+      "hasMap": "https://maps.app.goo.gl/CkrSw9BeQMksWmGz7",
+      "description": "Car repair and maintenance in Tallinn's Kadaka area, Iva 12: oil change, filter change, brake repair, tyre change, diagnostics, suspension, electrical work, bodywork, window tinting and headlight polishing. By arrangement also evenings and weekends.",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Tallinn"
+        },
+        {
+          "@type": "Place",
+          "name": "Kadaka, Tallinn"
+        },
+        {
+          "@type": "Place",
+          "name": "Mustamäe, Tallinn"
+        }
+      ],
+      "priceRange": "€€",
+      "currenciesAccepted": "EUR",
+      "knowsLanguage": [
+        "et",
+        "en"
+      ],
+      "sameAs": [
+        "https://www.instagram.com/misfire.studio/",
+        "https://maps.app.goo.gl/CkrSw9BeQMksWmGz7"
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.misfire.ee/en/oil-change#service",
+      "name": "Oil change",
+      "serviceType": "Engine oil and oil filter change",
+      "url": "https://www.misfire.ee/en/oil-change",
+      "areaServed": {
+        "@type": "City",
+        "name": "Tallinn"
+      },
+      "provider": {
+        "@id": "https://www.misfire.ee/#business"
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "price": 85,
+          "priceCurrency": "EUR",
+          "description": "Oil change with oil (up to 5 l) and oil filter"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does an oil change cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An oil change costs 85 € including engine oil (up to 5 litres), a new oil filter and labour. If your engine takes more than 5 litres, the extra oil is added to the price."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does an oil change take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually about 1 hour. Let us know when booking whether you want to wait or leave the car with us."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How often should I change the oil?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Check your car's service book. Most cars need it every 10,000–15,000 km or once a year, whichever comes first. If you drive mostly in town or short trips, change it more often."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What oil do you use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We choose oil that meets the car manufacturer's requirements. Tell us the make, model, year and engine in your request."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I bring my own oil and filter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Then you pay for labour only. Mention it in your request."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you change other filters at the same time?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A cabin or air filter change costs 20 € + filter. See filter change."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.misfire.ee/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Oil change",
+          "item": "https://www.misfire.ee/en/oil-change"
+        }
+      ]
+    }
+  ]
 }
 </script>
 </head>
@@ -75,7 +207,7 @@
   <div class="wrap price-wrap">
     <header class="page-head">
       <h1>Oil change in Tallinn</h1>
-      <p class="lede">We change engine oil and the oil filter at our workshop in the Kadaka area, Iva 12. An oil change costs 85&nbsp;€ including the oil (up to 5&nbsp;l) and the oil filter. By arrangement we also work evenings and weekends.</p>
+      <p class="lede">We change engine oil and the oil filter at our workshop in Kadaka, Iva 12. An oil change costs 85&nbsp;€ including the oil (up to 5&nbsp;l) and the oil filter, and takes about an hour. By arrangement we also work evenings and weekends.</p>
       <div class="btn-row" style="margin-top:1.25rem">
         <a class="btn btn-accent btn-stack" href="sms:+37256984655"><span>Text us</span><span class="nowrap">5698&nbsp;4655</span></a>
         <a class="btn btn-outline" href="/en/contact">Send a request</a>
@@ -85,19 +217,54 @@
     <table class="price-table">
       <caption class="visually-hidden">Oil change prices</caption>
       <tbody>
-          <tr><th scope="row">Oil change <span class="row-note">oil (up to 5 l) and oil filter included</span></th><td>85 €</td></tr>
+          <tr><th scope="row">Oil change <span class="row-note">oil (up to 5 l), oil filter and labour</span></th><td>85 €</td></tr>
           <tr><th scope="row">Cabin or air filter replacement <span class="row-note">labour; filter extra</span></th><td>20 €</td></tr>
       </tbody>
     </table>
     <h2 class="price-heading">What is included</h2>
     <div class="price-notes">
-      <p class="lede">We drain the old oil, replace the oil filter and fill the engine with new oil. Up to 5 litres of oil is included. If your engine takes more, the extra oil is added to the price.</p>
-      <p class="lede">If you like, we can replace the cabin or air filter at the same time (20&nbsp;€ labour, filter extra).</p>
+      <p class="lede">We drain the old engine oil, replace the oil filter and fill the engine with new oil that meets the manufacturer's requirements. Up to 5 litres of oil is included. If your engine takes more, the extra oil is added to the price.</p>
+      <p class="lede">If we notice anything during the job that needs attention, we tell you before doing any extra work.</p>
+    </div>
+    <h2 class="price-heading">How long it takes</h2>
+    <div class="price-notes">
+      <p class="lede">An oil change usually takes about 1 hour. Changing the cabin or air filter at the same time adds about half an hour.</p>
     </div>
     <h2 class="price-heading">How to book</h2>
     <div class="price-notes">
-      <p class="lede">Text us at <a class="text-link" href="sms:+37256984655">+372&nbsp;5698&nbsp;4655</a> or use the <a class="text-link" href="/en/contact">contact form</a>. Tell us the car make, model, year and engine (for example Volvo V40 1.8 petrol), and we will pick the right oil and filter and give you a free time.</p>
-      <p class="lede">We also do <a class="text-link" href="/en/tyre-change">tyre changes</a> and other maintenance. See all <a class="text-link" href="/en/prices">prices</a>.</p>
+      <p class="lede">Text us at <a class="text-link" href="sms:+37256984655">+372&nbsp;5698&nbsp;4655</a> or use the <a class="text-link" href="/en/contact">contact form</a>. Add the car make, model, year and engine (for example Volvo V40 1.8 petrol), and we will pick the right oil and filter and offer a time.</p>
+      <p class="lede">Our workshop is in Tallinn's Kadaka area at <a class="text-link" href="https://maps.app.goo.gl/CkrSw9BeQMksWmGz7" target="_blank" rel="noopener">Iva tn 12</a>, in the Mustamäe district. By arrangement we also work evenings and weekends, when most workshops are closed.</p>
+    </div>
+    <h2 class="price-heading" id="kkk">Frequently asked questions</h2>
+    <div class="faq">
+      <details class="faq-item">
+        <summary>How much does an oil change cost?</summary>
+        <p>An oil change costs 85&nbsp;€ including engine oil (up to 5 litres), a new oil filter and labour. If your engine takes more than 5 litres, the extra oil is added to the price.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How long does an oil change take?</summary>
+        <p>Usually about 1 hour. Let us know when booking whether you want to wait or leave the car with us.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How often should I change the oil?</summary>
+        <p>Check your car's service book. Most cars need it every 10,000–15,000 km or once a year, whichever comes first. If you drive mostly in town or short trips, change it more often.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What oil do you use?</summary>
+        <p>We choose oil that meets the car manufacturer's requirements. Tell us the make, model, year and engine in your request.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Can I bring my own oil and filter?</summary>
+        <p>Yes. Then you pay for labour only. Mention it in your request.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Can you change other filters at the same time?</summary>
+        <p>Yes. A cabin or air filter change costs 20&nbsp;€ + filter. See <a class="text-link" href="/en/filter-change">filter change</a>.</p>
+      </details>
+    </div>
+    <h2 class="price-heading">Other services</h2>
+    <div class="price-notes">
+      <p class="lede"><a class="text-link" href="/en/filter-change">Filter change</a> · <a class="text-link" href="/en/brake-repair">Brake repair</a> · <a class="text-link" href="/en/tyre-change">Tyre change</a> · <a class="text-link" href="/en/prices">All prices</a></p>
     </div>
   </div>
   <section class="section" style="padding-top:var(--section)">
@@ -105,7 +272,7 @@
       <div class="cta-band">
         <div class="section-head" style="margin:0">
           <h2>Book an oil change</h2>
-          <p class="lede">Iva 12, Tallinn. Evenings and weekends by arrangement.</p>
+          <p class="lede">Iva tn 12, Tallinn. Evenings and weekends by arrangement.</p>
         </div>
         <a class="btn btn-accent" href="sms:+37256984655">Text us</a>
       </div>
@@ -121,7 +288,7 @@
       </div>
       <div class="footer-col">
         <h2>Contact</h2>
-        <a href="https://maps.app.goo.gl/CkrSw9BeQMksWmGz7" target="_blank" rel="noopener">Iva 12, Tallinn</a>
+        <a href="https://maps.app.goo.gl/CkrSw9BeQMksWmGz7" target="_blank" rel="noopener">Iva tn 12, 12618 Tallinn</a>
         <a href="tel:+37256984655">+372&nbsp;5698&nbsp;4655</a>
         <a href="mailto:misfire@misfire.ee">misfire@misfire.ee</a>
         <a href="https://www.instagram.com/misfire.studio/" target="_blank" rel="noopener">@misfire.studio</a>
@@ -132,6 +299,8 @@
         <h2>Menu</h2>
         <a href="/en/tyre-change">Tyre change</a>
         <a href="/en/oil-change">Oil change</a>
+        <a href="/en/filter-change">Filter change</a>
+        <a href="/en/brake-repair">Brake repair</a>
         <a href="/en/prices">Prices</a>
         <a href="/en/contact">Contact</a>
       </div>
