@@ -4,7 +4,7 @@
 // The recipient address is a Cloudflare secret (MAIL_TO), not stored in this public repo.
 
 const FROM = { email: "veebileht@misfire.ee", name: "Misfire veebileht" };
-const LIMITS = { name: 100, phone: 40, email: 120, car: 120, message: 3000 };
+const LIMITS = { name: 100, phone: 40, email: 120, car: 120, plate: 20, message: 3000 };
 
 function json(body, status = 200) {
   return new Response(JSON.stringify(body), {
@@ -35,6 +35,7 @@ async function handleInquiry(request, env) {
   const phone = clean(data.phone, LIMITS.phone);
   const email = clean(data.email, LIMITS.email);
   const car = clean(data.car, LIMITS.car);
+  const plate = clean(data.plate, LIMITS.plate).toUpperCase();
   const message = clean(data.message, LIMITS.message);
 
   if (!name || phone.replace(/\D/g, "").length < 7 || !message) {
@@ -43,7 +44,7 @@ async function handleInquiry(request, env) {
   const replyTo = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ? email : undefined;
 
   const lang = clean(data.lang, 5) === "en" ? "inglise (vasta inglise keeles)" : "";
-  const rows = [["Nimi", name], ["Telefon", phone], ["E-post", email || "—"], ["Auto", car || "—"]];
+  const rows = [["Nimi", name], ["Telefon", phone], ["E-post", email || "—"], ["Auto", car || "—"], ["Reg. nr", plate || "—"]];
   if (lang) rows.push(["Keel", lang]);
   const text =
     "Uus päring kodulehelt www.misfire.ee\n\n" +
@@ -59,7 +60,7 @@ async function handleInquiry(request, env) {
     await env.EMAIL.send({
       from: FROM,
       to: env.MAIL_TO,
-      subject: `Uus päring: ${name}${car ? " – " + car : ""}`,
+      subject: `Uus päring: ${name}${car ? " – " + car : ""}${plate ? " (" + plate + ")" : ""}`,
       text,
       html,
       ...(replyTo ? { replyTo } : {}),

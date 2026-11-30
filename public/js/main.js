@@ -22,7 +22,7 @@ var CONFIG = {
     errName: "Please enter your name.",
     errPhone: "Please enter a phone number so we can get back to you.",
     errMsg: "Please describe briefly what the car needs.",
-    hello: "Hi! Request from the website:", lName: "Name: ", lPhone: "Phone: ", lEmail: "Email: ", lCar: "Car: ",
+    hello: "Hi! Request from the website:", lName: "Name: ", lPhone: "Phone: ", lEmail: "Email: ", lCar: "Car: ", lPlate: "Reg. no: ",
     sending: "Sending…", send: "Send request",
     ok: "<p><strong>Thank you, your request has been sent.</strong></p><p>We will get back to you soon.</p>",
     fail: "<p><strong>Sending failed.</strong> Please try again, text +372 5698 4655 or message us on Instagram.</p>",
@@ -34,7 +34,7 @@ var CONFIG = {
     errName: "Sisesta oma nimi.",
     errPhone: "Sisesta telefoninumber, et saaksime sinuga ühendust võtta.",
     errMsg: "Kirjelda lühidalt, mida autoga vaja teha on.",
-    hello: "Tere! Päring kodulehelt:", lName: "Nimi: ", lPhone: "Telefon: ", lEmail: "E-post: ", lCar: "Auto: ",
+    hello: "Tere! Päring kodulehelt:", lName: "Nimi: ", lPhone: "Telefon: ", lEmail: "E-post: ", lCar: "Auto: ", lPlate: "Reg. nr: ",
     sending: "Saadan…", send: "Saada päring",
     ok: "<p><strong>Aitäh, päring on saadetud.</strong></p><p>Võtame sinuga peagi ühendust.</p>",
     fail: "<p><strong>Päringu saatmine ebaõnnestus.</strong> Proovi uuesti, kirjuta +372 5698 4655 või kirjuta meile Instagramis.</p>",
@@ -143,6 +143,7 @@ var CONFIG = {
       var lines = [T.hello, "", T.lName + data.name, T.lPhone + data.phone];
       if (data.email) lines.push(T.lEmail + data.email);
       if (data.car) lines.push(T.lCar + data.car);
+      if (data.plate) lines.push(T.lPlate + data.plate);
       lines.push("", data.message);
       return lines.join("\n");
     }
@@ -174,6 +175,7 @@ var CONFIG = {
         phone: form.elements.phone.value.trim(),
         email: form.elements.email.value.trim(),
         car: form.elements.car.value.trim(),
+        plate: form.elements.plate ? form.elements.plate.value.trim().toUpperCase() : "",
         message: form.elements.message.value.trim(),
         website: form.elements.website.value,
         lang: EN ? "en" : "et"
