@@ -6,7 +6,7 @@
 /* ---------- CONFIG: edit these ---------- */
 var CONFIG = {
   // Instagram username. Buttons and the form open a direct message to it.
-  instagram: "misfire.studio",
+  instagram: "misfire.customs",
 
   // Where the contact form posts. The Worker in src/worker.js emails it to the garage.
   // Leave empty ("") and the form copies the request and opens an Instagram message instead.
