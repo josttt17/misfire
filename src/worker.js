@@ -82,6 +82,15 @@ export default {
       return Response.redirect(url.toString(), 301);
     }
     if (url.pathname === "/api/paring") return handleInquiry(request, env);
+    // .txt files (llms.txt, robots.txt) come from public/ as "text/plain" with no charset,
+    // so some AI tools would misread € and õ. Say UTF-8 explicitly.
+    if (url.pathname.endsWith(".txt")) {
+      const res = await env.ASSETS.fetch(request);
+      if (!res.ok) return res;
+      const out = new Response(res.body, res);
+      out.headers.set("Content-Type", "text/plain; charset=utf-8");
+      return out;
+    }
     return env.ASSETS.fetch(request);
   },
 };
