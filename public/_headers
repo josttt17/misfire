@@ -7,6 +7,13 @@
   X-Frame-Options: SAMEORIGIN
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+  Link: </llms.txt>; rel="describedby"
+
+# llms.txt: short summary of the site for AI tools (see llmstxt.org).
+# Kept out of Google results, as Google suggests; AI tools still read it.
+# The Link header above points every page to it.
+/llms.txt
+  X-Robots-Tag: noindex
 
 # Images and icons rarely change: browsers keep them for 30 days.
 # When replacing an image, give the new file a new name.

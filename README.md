@@ -25,6 +25,7 @@ misfire/
 ├── assets/
 │   └── img/            Put all photos here
 ├── 404.html          "Page not found" page
+├── llms.txt          Plain-text summary for AI tools (services, prices, contact, page links)
 ├── robots.txt
 └── sitemap.xml
 ```
@@ -48,7 +49,7 @@ The domain (`https://www.misfire.ee`) is already set in canonical links, Open Gr
 | 4 | Photos | See section 3. Every grey/orange striped box is a placeholder. |
 | 5 | Social share image | Done: `public/assets/og-image.jpg` (logo on black, 1200×630). Swap for a before/after shot with the logo later if wanted. |
 | 6 | Opening hours | Intentionally not shown on the site (by owner's choice). If added later: footer of all pages, `kontakt.html`, and `openingHours` in the JSON-LD in `index.html`. |
-| 7 | Instagram | Set to `@misfire.studio`. Message buttons open `https://ig.me/m/misfire.studio`; username is also in `CONFIG.instagram` in `js/main.js`. |
+| 7 | Instagram | Set to `@misfire.customs`. Message buttons open `https://ig.me/m/misfire.customs`; username is also in `CONFIG.instagram` in `js/main.js`. |
 | 8 | Contact form | Decide how it sends. See section 5. |
 
 Phone (`+372 5698 4655`), Instagram (`@misfire.studio`) and address (`Iva 12, Tallinn`) are already correct.
@@ -163,6 +164,7 @@ GDPR: the form collects a name and phone number. Add a one-line privacy note und
 ## 7. Content notes for the owner
 
 - The price list only covers mechanical work. Keretööd and toonimine have no prices, so their cards on the home page link to "Küsi hinda" (contact) instead of the price list. Add prices to `hinnakiri.html` if wanted.
+- Prices appear in many places: page text, titles and meta descriptions, JSON-LD and FAQ answers, in both languages, and in `public/llms.txt`. When a price changes, search the whole `public/` folder for the old price and change every hit.
 - Mobile action bar: phones show a fixed "Helista / Instagram" bar at the bottom of every page except Kontakt. To remove it, delete the `<div class="action-bar">` block and `class="has-action-bar"` on `<body>` in each page.
 
 ---
@@ -179,7 +181,7 @@ After launch:
 ### Test checklist
 - [ ] iPhone Safari and Android Chrome: menu opens and closes, all links work, no sideways scrolling
 - [ ] Before/after slider drags on touch and with keyboard arrows
-- [ ] "Helista" opens the dialler, Instagram buttons open a message to @misfire.studio
+- [ ] "Helista" opens the dialler, Instagram buttons open a message to @misfire.customs
 - [ ] Form: empty submit shows errors; filled submit sends (or copies the text and opens Instagram)
 - [ ] Gallery filters show and hide the right items
 - [ ] Lighthouse: aim for 90+ on Performance, Accessibility, SEO (mobile)
